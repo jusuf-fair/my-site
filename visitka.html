@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Моя первая страница</title>
+  <style>
+    /* Сброс отступов по умолчанию у браузера */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Georgia', serif;
+      background-color: #1a1a2e;
+      color: #eaeaea;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    .card {
+      background-color: #16213e;
+      border-radius: 16px;
+      padding: 40px 32px;
+      max-width: 400px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    }
+
+    .avatar {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      background-color: #800080;
+      margin: 0 auto 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 36px;
+      font-weight: bold;
+      color: white;
+    }
+
+    h1 {
+      font-size: 24px;
+      margin-bottom: 6px;
+    }
+
+    .role {
+      color: #a8a8b3;
+      font-size: 15px;
+      margin-bottom: 20px;
+    }
+
+    .tags {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+
+    .tag {
+      background-color: #0f3460;
+      color: #eaeaea;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-family: Arial, sans-serif;
+    }
+           .btn {
+      display: inline-block;
+      background-color: #e94560;
+      color: white;
+      text-decoration: none;
+      padding: 12px 28px;
+      border-radius: 8px;
+      font-family: Arial, sans-serif;
+      font-size: 15px;
+      transition: background-color 0.2s ease;
+    }
+      body.light .btn {
+        background-color: #FFA500;
+ }
+    .btn:hover {
+      background-color: #c9314f;
+    }
+.theme-btn {
+  display: block;
+  margin: 24px auto 0;
+  background: none;
+  border: 1px solid #555555;
+  color: #eaeaea;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+body.light {
+  background-color: #F5F5DC;
+  color: #1a1a2e;
+}
+
+body.light .card {
+  background-color: #ffffff;
+}
+
+body.light .role {
+  color:#555555;
+}
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="avatar">Я</div>
+    <h1>Йусуф</h1>
+    <p class="role">ссылка на тг по кнопке ниже</p>
+    <div class="tags">
+      <span class="tag">HTML</span>
+      <span class="tag">CSS</span>
+      <span class="tag">В процессе</span>
+    </div>
+    <a href="https://t.me/jusuf_fair" class="btn">Связаться</a><a href="portfolio.html" class="btn" style="margin-top: 12px; background-color: #004DFF;">Мои проекты</a>
+<button class="theme-btn" onclick="toggleTheme()">🌙 Сменить тему</button>
+  </div>
+
+<script>
+  function toggleTheme() {
+    document.body.classList.toggle('light');
+  }
+</script>
+</body>
+</html>
